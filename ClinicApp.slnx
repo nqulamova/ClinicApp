@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClinicApp.Data/ClinicApp.Data.csproj" />
+  <Project Path="ClinicApp.UI/ClinicApp.UI.csproj" />
+</Solution>
